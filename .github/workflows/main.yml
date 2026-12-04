@@ -8,14 +8,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Unpack source.zip if present
+        run: |
+          if [ -f source.zip ]; then
+            echo "found source.zip, unpacking"
+            unzip -o -q source.zip -d .
+          else
+            echo "no source.zip, building from repo files"
+          fi
+
+      - name: Show version
+        run: grep '^mod_version' gradle.properties
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      - run: chmod +x gradlew
+      - run: chmod +x gradlew || true
 
-      - run: ./gradlew build --no-daemon --no-parallel --max-workers=2 --console=plain
+      - name: Build
+        run: ./gradlew build --no-daemon --no-parallel --max-workers=2 --console=plain
 
       - uses: actions/upload-artifact@v4
         if: success()
