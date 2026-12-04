@@ -1,0 +1,30 @@
+{
+  "spell.starlight_arcana.starlight_bolt": "星辉之矢",
+  "spell.starlight_arcana.starlight_bolt.guide": "把群星之间的光凝成一道长枪。光束沿你的视线飞行，命中的第一个目标会被贯穿。",
+  "spell.starlight_arcana.astral_veil": "星界之帷",
+  "spell.starlight_arcana.astral_veil.guide": "以一层稀薄的星辉包裹施法者，短时间内强化抗击打能力，并吸收少量伤害。",
+  "spell.starlight_arcana.starlight_nova": "星辉新星",
+  "spell.starlight_arcana.starlight_nova.guide": "以自身为圆心炸开三重光环，击伤并推开周围所有敌人。",
+  "spell.starlight_arcana.starblink": "星轨跃迁",
+  "spell.starlight_arcana.starblink.guide": "在两点星光之间折叠距离，起点与终点各留下一枚渐渐消散的法阵。",
+  "spell.starlight_arcana.comet_strike": "星陨",
+  "spell.starlight_arcana.comet_strike.guide": "从天空召下一颗星的碎片，砸在远处的落点上，把地面砸出冲击环。",
+
+  "item.starlight_arcana.starlight_staff": "星辉法杖",
+
+  "school.starlight_arcana.starlight": "星辉",
+
+  "attribute.starlight_arcana.starlight_spell_power": "星辉法术强度",
+  "attribute.starlight_arcana.starlight_spell_resistance": "星辉法术抗性",
+
+  "ui.starlight_arcana.damage": "伤害：%s",
+  "ui.starlight_arcana.duration": "持续：%s",
+  "ui.starlight_arcana.absorption": "吸收：%s",
+  "ui.starlight_arcana.radius": "半径：%s",
+  "ui.starlight_arcana.range": "距离：%s",
+
+  "advancement.starlight_arcana.root.title": "星辉秘典",
+  "advancement.starlight_arcana.root.description": "群星自有它们的一套魔法。",
+  "advancement.starlight_arcana.staff.title": "执星为杖",
+  "advancement.starlight_arcana.staff.description": "合成星辉法杖，把一片夜空握在手里。"
+}

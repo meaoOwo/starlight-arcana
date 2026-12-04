@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "starlight_arcana:starlight_staff"
+    },
+    "title": {
+      "translate": "advancement.starlight_arcana.root.title"
+    },
+    "description": {
+      "translate": "advancement.starlight_arcana.root.description"
+    },
+    "background": "minecraft:textures/block/amethyst_block.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

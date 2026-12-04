@@ -1,0 +1,30 @@
+{
+  "spell.starlight_arcana.starlight_bolt": "Starlight Bolt",
+  "spell.starlight_arcana.starlight_bolt.guide": "Condenses the light between stars into a lance. The beam travels along your line of sight and pierces the first thing it meets.",
+  "spell.starlight_arcana.astral_veil": "Astral Veil",
+  "spell.starlight_arcana.astral_veil.guide": "Wraps the caster in a thin shell of starlight, hardening against blows and absorbing a little damage.",
+  "spell.starlight_arcana.starlight_nova": "Starlight Nova",
+  "spell.starlight_arcana.starlight_nova.guide": "Bursts outward from the caster in three rings of light, striking and throwing back everything nearby.",
+  "spell.starlight_arcana.starblink": "Starblink",
+  "spell.starlight_arcana.starblink.guide": "Collapses the distance between two points of starlight, leaving a fading sigil at both ends.",
+  "spell.starlight_arcana.comet_strike": "Comet Strike",
+  "spell.starlight_arcana.comet_strike.guide": "Calls a splinter of a star down from the sky onto a distant point, crushing the ground where it lands.",
+
+  "item.starlight_arcana.starlight_staff": "Starlight Staff",
+
+  "school.starlight_arcana.starlight": "Starlight",
+
+  "attribute.starlight_arcana.starlight_spell_power": "Starlight Spell Power",
+  "attribute.starlight_arcana.starlight_spell_resistance": "Starlight Spell Resistance",
+
+  "ui.starlight_arcana.damage": "Damage: %s",
+  "ui.starlight_arcana.duration": "Duration: %s",
+  "ui.starlight_arcana.absorption": "Absorption: %s",
+  "ui.starlight_arcana.radius": "Radius: %s",
+  "ui.starlight_arcana.range": "Range: %s",
+
+  "advancement.starlight_arcana.root.title": "Starlight Arcana",
+  "advancement.starlight_arcana.root.description": "The stars keep their own kind of magic.",
+  "advancement.starlight_arcana.staff.title": "A Staff of Falling Stars",
+  "advancement.starlight_arcana.staff.description": "Craft the Starlight Staff and hold a piece of the night sky."
+}

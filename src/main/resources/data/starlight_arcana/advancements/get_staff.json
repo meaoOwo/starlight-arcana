@@ -1,0 +1,31 @@
+{
+  "parent": "starlight_arcana:root",
+  "display": {
+    "icon": {
+      "item": "starlight_arcana:starlight_staff"
+    },
+    "title": {
+      "translate": "advancement.starlight_arcana.staff.title"
+    },
+    "description": {
+      "translate": "advancement.starlight_arcana.staff.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_staff": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starlight_arcana:starlight_staff"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
