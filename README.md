@@ -46,6 +46,17 @@ starlight-arcana/
 3. 法术还没接掉落表、职业技能树、图鉴解锁，所以默认只能从创造模式/指令拿到。
 4. `irons_spells_range=[3.15.0,)` 是我设的底线，没逐版本验证过兼容性。
 
+## 编译状态（2026-12-04，GitHub Actions）
+
+**`compileJava` 已通过。** 5 个法术、法杖、渲染器、粒子全部编译无误，只有两条 API 弃用提醒
+（`ISpellContainer.addSpell` 的 4 参数版本，已改用可变容器的 3 参数版本）。
+
+第一次 CI 卡在 `processResources`：`mods.toml` 里写了老式占位符 `${file.jarVersion}`，
+新版模板引擎里没有 `file` 这个键。已改成 `${mod_version}`。
+
+> 顺带确认：本机那个 `ReadOnlyFileSystemException` 是**这台机器独有的**问题。
+> 同一个工程在 GitHub 的 Ubuntu 机器上一次跑通了 MCP/AT 全流程。
+
 ## 编译排错记录（2026-12-04）
 
 两个已经查明的坑，记下来免得重复踩：

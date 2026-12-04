@@ -7,6 +7,7 @@ import com.starlightarcana.registry.ModSpells;
 import io.redspace.ironsspellbooks.api.item.ISpellbook;
 import io.redspace.ironsspellbooks.api.spells.IPresetSpellContainer;
 import io.redspace.ironsspellbooks.api.spells.ISpellContainer;
+import io.redspace.ironsspellbooks.api.spells.ISpellContainerMutable;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
@@ -45,13 +46,16 @@ public class StarlightStaffItem extends Item implements ISpellbook, IPresetSpell
         }
 
         // create(槽位数, 必须装备, 开启法术轮盘)
-        ISpellContainer container = ISpellContainer.create(SPELL_SLOTS, true, true);
+        // 用 mutableCopy() 拿可变容器：addSpell 的 4 参数版本已被标记为「将来移除」，
+        // 可变容器上的 3 参数版本才是当前写法。
+        ISpellContainerMutable container =
+                ISpellContainer.create(SPELL_SLOTS, true, true).mutableCopy();
 
         // 预置两个一星法术，让法杖到手就能用
-        container.addSpell(ModSpells.STARLIGHT_BOLT.get(), 1, true, stack);
-        container.addSpell(ModSpells.ASTRAL_VEIL.get(), 1, true, stack);
+        container.addSpell(ModSpells.STARLIGHT_BOLT.get(), 1, true);
+        container.addSpell(ModSpells.ASTRAL_VEIL.get(), 1, true);
 
-        ISpellContainer.set(stack, container);
+        ISpellContainer.set(stack, container.toImmutable());
     }
 
     /**
