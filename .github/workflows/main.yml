@@ -16,3 +16,10 @@ jobs:
       - run: chmod +x gradlew
 
       - run: ./gradlew build --no-daemon --no-parallel --max-workers=2 --console=plain
+
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: starlight-arcana-jar
+          path: build/libs/*.jar
+          if-no-files-found: warn
